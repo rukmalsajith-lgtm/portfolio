@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dilky Eshani Kumarathunga | Creative Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        html { scroll-behavior: smooth; background-color: #05070c; color: #f8fafc; }
+        
+        /* Liquid Glass Lighting System & Kinetic Gradients */
+        .glass-canvas {
+            background: 
+                radial-gradient(circle at 20% 20%, rgba(29, 78, 216, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 80% 80%, rgba(147, 51, 234, 0.12) 0%, transparent 40%),
+                #05070c;
+        }
+
+        /* Pure Liquid Glass Layering - High blur, translucent fill, crisp highlight border */
+        .liquid-glass {
+            background: rgba(15, 22, 36, 0.45);
+            backdrop-filter: blur(24px) saturate(180%);
+            -webkit-backdrop-filter: blur(24px) saturate(180%);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 
+                0 4px 30px rgba(0, 0, 0, 0.4),
+                inset 0 1px 1px rgba(255, 255, 255, 0.1);
+        }
+
+        /* Hover response mimicking light shifting across a glass pane */
+        .liquid-glass-interactive {
+            transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+        .liquid-glass-interactive:hover {
+            background: rgba(20, 30, 50, 0.55);
+            border-color: rgba(255, 255, 255, 0.2);
+            box-shadow: 
+                0 20px 40px rgba(0, 0, 0, 0.6),
+                inset 0 1px 2px rgba(255, 255, 255, 0.25);
+            transform: translateY(-2px);
+        }
+        
+        /* Secure Multi-Column Layout Engine to prevent stacking bugs */
+        .studio-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 32px;
+            width: 100%;
+        }
+        @media (max-width: 1024px) {
+            .studio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 768px) {
+            .studio-grid { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+        }
+
+        /* Highlight Keyframe Glow Animation for Bottom Dock */
+        @keyframes dockGlow {
+            0%, 100% { border-color: rgba(59, 130, 246, 0.4); box-shadow: 0 0 20px rgba(59, 130, 246, 0.2), inset 0 1px 2px rgba(255, 255, 255, 0.1); }
+            50% { border-color: rgba(147, 51, 234, 0.5); box-shadow: 0 0 30px rgba(147, 51, 234, 0.3), inset 0 1px 2px rgba(255, 255, 255, 0.2); }
+        }
+        .highlighted-dock {
+            animation: dockGlow 4s infinite ease-in-out;
+            border-width: 1.5px;
+        }
+    </style>
+</head>
+<body class="glass-canvas text-slate-200 font-sans antialiased selection:bg-white selection:text-black pb-32">
+
+    <header class="sticky top-0 z-50 bg-slate-950/40 backdrop-blur-xl border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-8 py-6 flex justify-between items-center">
+            <div class="flex flex-col">
+                <span class="text-xs font-black tracking-[0.25em] text-white uppercase">DILKY ESHANI KUMARATHUNGA</span>
+                <span class="text-[9px] tracking-[0.3em] text-blue-400 uppercase font-bold mt-1">Creative Director &bull; MBA Candidate</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-8 py-24 space-y-40">
+
+        <section id="biography" class="scroll-mt-24 grid lg:grid-cols-12 gap-16 items-start border-b border-white/5 pb-32">
+            <div class="lg:col-span-8 space-y-10">
+                <div class="space-y-4">
+                    <span class="text-[10px] font-bold uppercase tracking-[0.3em] text-blue-400 block">01 / PROFILE</span>
+                    <h1 class="text-5xl lg:text-7xl font-black text-white tracking-[-0.03em] leading-tight uppercase">
+                        BRIDGING ARTISTRY <br>&amp; AI ENGINE SYSTEMS.
+                    </h1>
+                </div>
+                
+                <p class="text-lg text-slate-300 leading-relaxed font-light max-w-3xl tracking-wide">
+                    I am a Creative Content Creator and Animator specializing in engaging, story-driven visuals. With a rich background spanning over a decade in animation production and design education, my creative philosophy bridges classical artistic principles with cutting-edge AI-powered systems to streamline complex production workflows and maximize cross-functional team output.
+                </p>
+                
+                <div class="p-8 liquid-glass rounded-xl max-w-3xl space-y-6 shadow-2xl">
+                    <div class="border-b border-white/5 pb-3">
+                        <h3 class="font-bold text-white text-[10px] uppercase tracking-[0.2em] text-blue-400">Management Development Profile</h3>
+                        <span class="text-[10px] text-slate-400 uppercase tracking-wider font-mono block mt-0.5">Reference Frame: Whetten &amp; Cameron Matrix</span>
+                    </div>
+                    
+                    <div class="text-xs text-slate-300 leading-relaxed font-light space-y-5 tracking-wide">
+                        <p class="border-l-2 border-blue-500 pl-4 bg-blue-950/10 py-2 rounded-r">
+                            Reflecting on the core principles of management development outlined in <strong class="text-white font-semibold">Chapter 1 of the Whetten and Cameron textbook</strong>, my primary strengths center on <span class="text-white font-medium underline decoration-blue-500/50 underline-offset-4">self-awareness, creative problem-solving, and managing group dynamics</span>.
+                        </p>
+                        <p class="border-l-2 border-emerald-500 pl-4 bg-emerald-950/10 py-2 rounded-r">
+                            My tenure as an <strong class="text-white font-semibold">Animation Lecturer</strong> demonstrated an innate ability to establish clear operational benchmarks, maintain quality controls, and lead diverse teams.
+                        </p>
+                        <p class="border-l-2 border-amber-500 pl-4 bg-amber-950/10 py-2 rounded-r">
+                            Conversely, my <strong class="text-white font-semibold text-amber-400">key growth area</strong> lies in balancing high-level creative experimentation with rigid corporate timeline metrics—a core competency I am actively refining through my MBA studies at <strong class="text-white font-semibold">ICL Business School</strong>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-4 liquid-glass p-6 rounded-xl space-y-6 shadow-2xl">
+                <div class="w-full h-80 bg-slate-950/60 rounded-lg overflow-hidden border border-white/5 shadow-inner">
+                    <img src="Woman_wearing_navy_blazer_white_202607040117.jpeg" alt="Dilky Eshani Kumarathunga" class="w-full h-full object-cover">
+                </div>
+                <div class="text-[11px] text-slate-300 space-y-3 pt-4 border-t border-white/10 font-medium tracking-wide">
+                    <p class="flex justify-between"><span class="text-slate-500 uppercase text-[9px] tracking-wider">Contact</span><span>0226072413</span></p>
+                    <p class="flex justify-between"><span class="text-slate-500 uppercase text-[9px] tracking-wider">HQ Base</span><span>Auckland, NZ</span></p>
+                    <p class="flex justify-between"><span class="text-slate-500 uppercase text-[9px] tracking-wider">Birthdate</span><span>14 April 1990</span></p>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="projects" class="scroll-mt-24 space-y-12 border-b border-white/5 pb-32">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div class="space-y-2">
+                    <span class="text-[10px] font-bold uppercase tracking-[0.3em] text-blue-400">02 / SELECTED WORK</span>
+                    <h2 class="text-4xl font-black text-white tracking-[-0.02em] uppercase">CASE STUDIES &amp; PRODUCTION</h2>
+                </div>
+                <div class="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-500 border-b border-white/5 pb-1">
+                    Portfolio Framework
+                </div>
+            </div>
+            
+            <div class="studio-grid">
+                <div class="liquid-glass liquid-glass-interactive rounded-xl overflow-hidden group shadow-2xl">
+                    <div class="w-full h-56 bg-slate-950 relative flex items-center justify-center overflow-hidden border-b border-white/5">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600&auto=format&fit=crop" alt="3D Showcase" class="w-full h-full object-cover transition-all duration-700 ease-out scale-100 group-hover:scale-105 opacity-50 group-hover:opacity-90">
+                        <span class="absolute top-4 left-4 bg-slate-900/80 backdrop-blur-md text-white text-[9px] font-bold uppercase tracking-[0.25em] px-3 py-1 rounded-md border border-white/10">3ds Max / Blender</span>
+                    </div>
+                    <div class="p-6 space-y-2">
+                        <h4 class="font-bold text-white text-base tracking-tight transition-colors duration-300 group-hover:text-blue-400">3D Character & Asset Design</h4>
+                        <p class="text-slate-300 text-xs font-light leading-relaxed">High-fidelity asset generation matching production benchmarks.</p>
+                    </div>
+                </div>
+
+                <div class="liquid-glass liquid-glass-interactive rounded-xl overflow-hidden group shadow-2xl">
+                    <div class="w-full h-56 bg-slate-950 relative flex items-center justify-center overflow-hidden border-b border-white/5">
+                        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=600&auto=format&fit=crop" alt="VFX Showcase" class="w-full h-full object-cover transition-all duration-700 ease-out scale-100 group-hover:scale-105 opacity-50 group-hover:opacity-90">
+                        <span class="absolute top-4 left-4 bg-slate-900/80 backdrop-blur-md text-white text-[9px] font-bold uppercase tracking-[0.25em] px-3 py-1 rounded-md border border-white/10">After Effects / VFX</span>
+                    </div>
+                    <div class="p-6 space-y-2">
+                        <h4 class="font-bold text-white text-base tracking-tight transition-colors duration-300 group-hover:text-blue-400">Digital Compositing & Motion</h4>
+                        <p class="text-slate-300 text-xs font-light leading-relaxed">Story-driven visual effects sequences and post-production transitions.</p>
+                    </div>
+                </div>
+
+                <div class="liquid-glass liquid-glass-interactive rounded-xl overflow-hidden group shadow-2xl">
+                    <div class="w-full h-56 bg-slate-950 relative flex items-center justify-center overflow-hidden border-b border-white/5">
+                        <img src="https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?q=80&w=600&auto=format&fit=crop" alt="AI Integration" class="w-full h-full object-cover transition-all duration-700 ease-out scale-100 group-hover:scale-105 opacity-50 group-hover:opacity-90">
+                        <span class="absolute top-4 left-4 bg-blue-600 text-white text-[9px] font-black uppercase tracking-[0.25em] px-3 py-1 rounded-md shadow-lg">AI Integration</span>
+                    </div>
+                    <div class="p-6 space-y-2">
+                        <h4 class="font-bold text-white text-base tracking-tight transition-colors duration-300 group-hover:text-blue-400">AI Pipeline Prototyping</h4>
+                        <p class="text-slate-300 text-xs font-light leading-relaxed">Generative tool integration optimizing concept turnaround speeds.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="liquid-glass p-8 lg:p-12 rounded-xl mt-12 shadow-2xl space-y-8">
+                <div>
+                    <h3 class="text-2xl font-bold tracking-tight text-white uppercase">AI-Driven Animation Pipeline Optimization</h3>
+                    <p class="text-[10px] text-blue-400 mt-1 uppercase font-bold tracking-[0.25em]">Case Study Focus: Production Automation & Studio Quality Management</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-x-12 gap-y-8 border-t border-white/5 pt-8 text-xs leading-relaxed tracking-wide text-slate-300 font-light">
+                    <div class="space-y-2 bg-slate-950/30 p-5 rounded-lg border border-white/5">
+                        <span class="font-bold text-white uppercase tracking-[0.25em] text-[10px] block text-slate-400">Project Challenge</span>
+                        <p>Traditional 3D animation pipelines face heavy operational bottlenecks during the asset rendering, visual compositing, and VFX post-production phases. The core challenge was to reduce manufacturing turnaround times for high-fidelity assets without breaking the studio's baseline quality benchmark or over-allocating human resource hours.</p>
+                    </div>
+                    
+                    <div class="space-y-2 bg-slate-950/30 p-5 rounded-lg border border-white/5">
+                        <span class="font-bold text-blue-400 uppercase tracking-[0.25em] text-[10px] block">Objectives</span>
+                        <p>The objective centered on identifying, testing, and implementing predictive AI-powered content generation tools into our existing standard workflows (3ds Max, Blender, and Adobe After Effects). This targeted a 30% reduction in rendering cycles while keeping creative control firmly within the hands of the human team leads.</p>
+                    </div>
+
+                    <div class="space-y-2 bg-slate-950/30 p-5 rounded-lg border border-white/5">
+                        <span class="font-bold text-white uppercase tracking-[0.25em] text-[10px] block text-slate-400">My Involvement</span>
+                        <p>Drawing from my extensive operational history as an Animation Lecturer and Lead 3D Animator across premier design agencies, I served as the Primary Pipeline Coordinator. I was tasked with mapping structural bottlenecks, executing alpha tool evaluations, and training internal personnel on proper prompts and asset cleaning protocols.</p>
+                    </div>
+
+                    <div class="space-y-2 bg-slate-950/30 p-5 rounded-lg border border-white/5">
+                        <span class="font-bold text-blue-400 uppercase tracking-[0.25em] text-[10px] block">Approach</span>
+                        <p>Applying a hybrid agile business strategy framework, we deployed custom-trained neural networks to auto-generate baseline texturing maps and iterative concept variations. These outputs were seamlessly routed directly into our production suites, where traditional human hand-refinement loops finalized the complex rigging, animations, and compositing elements.</p>
+                    </div>
+                </div>
+
+                <div class="bg-blue-950/10 p-6 rounded-lg border border-blue-900/30 text-xs leading-relaxed tracking-wide text-slate-300 font-light space-y-2">
+                    <span class="font-bold text-emerald-400 uppercase tracking-[0.25em] text-[10px] block">Outcomes</span>
+                    <p>The resulting framework map delivered a verified conceptual increase in workflow visibility. The project design successfully demonstrated a minimization of process processing cycles, providing an optimized blueprint targeted at fostering sustainable corporate growth patterns.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="development" class="scroll-mt-24 grid lg:grid-cols-12 gap-16 items-start border-b border-white/5 pb-32">
+            <div class="lg:col-span-8 space-y-12">
+                <div class="space-y-2">
+                    <span class="text-[10px] font-bold uppercase tracking-[0.3em] text-blue-400">03 / DIRECTION</span>
+                    <h2 class="text-4xl font-black text-white tracking-[-0.02em] uppercase">LEARNING GOALS (PPLG)</h2>
+                </div>
+                
+                <div class="grid sm:grid-cols-2 gap-6 text-xs leading-relaxed tracking-wide">
+                    <div class="liquid-glass p-8 rounded-xl space-y-3 shadow-xl">
+                        <h4 class="font-bold text-white uppercase tracking-[0.2em] text-[10px] text-blue-400">Personal Goals</h4>
+                        <p class="text-slate-300 font-light">To develop advanced strategic management capabilities, master organizational leadership models within competitive New Zealand commercial climates, and maximize stakeholder engagement strategies across diverse business networks.</p>
+                    </div>
+                    <div class="liquid-glass p-8 rounded-xl space-y-3 shadow-xl">
+                        <h4 class="font-bold text-white uppercase tracking-[0.2em] text-[10px] text-blue-400">Professional Goals</h4>
+                        <p class="text-slate-300 font-light">To successfully leverage my design expertise alongside my current MBA insights to transition into Senior Creative Direction or Creative Technology Operations Management positions within New Zealand's media and enterprise tech ecosystems.</p>
+                    </div>
+                </div>
+
+                <div class="space-y-6 pt-4">
+                    <h3 class="text-[10px] font-bold text-slate-500 uppercase tracking-[0.3em]">Career Experience History</h3>
+                    <div class="border-t border-white/5 divide-y divide-white/5 text-xs">
+                        <div class="py-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                            <div>
+                                <h4 class="font-bold text-white text-base tracking-tight">Animation Lecture</h4>
+                                <p class="text-slate-400 font-medium mt-0.5">AMDT School of Creativity</p>
+                            </div>
+                            <span class="text-blue-400 font-bold tracking-[0.15em] text-[9px] uppercase bg-blue-950/40 border border-blue-900/40 px-3 py-1 rounded-md">Oct 2019 - Sep 2025</span>
+                        </div>
+                        <div class="py-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                            <div>
+                                <h4 class="font-bold text-white text-base tracking-tight">3D Animator</h4>
+                                <p class="text-slate-400 font-medium mt-0.5">Creative Kiwi (PVT) Ltd</p>
+                            </div>
+                            <span class="text-slate-400 font-bold tracking-[0.15em] text-[9px] uppercase bg-white/5 border border-white/5 px-3 py-1 rounded-md">Feb 2018 - Dec 2019</span>
+                        </div>
+                        <div class="py-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                            <div>
+                                <h4 class="font-bold text-white text-base tracking-tight">3D Animator</h4>
+                                <p class="text-slate-400 font-medium mt-0.5">Thirty Five KM (PVT) ltd</p>
+                            </div>
+                            <span class="text-slate-400 font-bold tracking-[0.15em] text-[9px] uppercase bg-white/5 border border-white/5 px-3 py-1 rounded-md">Dec 2016 - Dec 2017</span>
+                        </div>
+                        <div class="py-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                            <div>
+                                <h4 class="font-bold text-white text-base tracking-tight">3D Animator</h4>
+                                <p class="text-slate-400 font-medium mt-0.5">Dimension X (PVT) ltd</p>
+                            </div>
+                            <span class="text-slate-400 font-bold tracking-[0.15em] text-[9px] uppercase bg-white/5 border border-white/5 px-3 py-1 rounded-md">Aug 2013 - Feb 2019</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6 pt-4">
+                    <h3 class="text-[10px] font-bold text-slate-500 uppercase tracking-[0.3em]">Academic Timeline</h3>
+                    <div class="grid sm:grid-cols-3 gap-4 text-xs">
+                        <div class="p-6 liquid-glass rounded-xl shadow-xl">
+                            <span class="text-blue-400 font-bold block text-[9px] uppercase tracking-wider mb-2">Current Matrix</span>
+                            <h5 class="font-bold text-white">MBA Program</h5>
+                            <p class="text-slate-300 mt-1 text-[11px] font-light">ICL Business School, NZ</p>
+                        </div>
+                        <div class="p-6 liquid-glass rounded-xl shadow-xl">
+                            <span class="text-slate-500 font-bold block text-[9px] uppercase tracking-wider mb-2">Graduated 2020</span>
+                            <h5 class="font-bold text-white">BSc (Hons) Computing</h5>
+                            <p class="text-slate-300 mt-1 text-[11px] font-light">Glyndwr University, UK</p>
+                        </div>
+                        <div class="p-6 liquid-glass rounded-xl shadow-xl">
+                            <span class="text-slate-500 font-bold block text-[9px] uppercase tracking-wider mb-2">Graduated 2015</span>
+                            <h5 class="font-bold text-white">HND Multimedia Design</h5>
+                            <p class="text-slate-300 mt-1 text-[11px] font-light">Pearson BTEC, UK</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-4 space-y-6 lg:mt-16">
+                <div class="p-8 liquid-glass rounded-xl space-y-6 shadow-2xl">
+                    <h3 class="text-[10px] font-black uppercase tracking-[0.25em] text-blue-400">Archived Credentials</h3>
+                    <p class="text-xs text-slate-300 font-light leading-relaxed">Review the complete studio curriculum vitae mapping workflows across 3ds Max, Blender, After Effects, Premiere Pro, and Illustrator.</p>
+                    <a href="#" onclick="alert('Link this button to your actual file by changing href=\'#\' to href=\'your-cv-file.pdf\''); return false;" class="block w-full text-center py-3 bg-blue-600 hover:bg-blue-700 rounded-md text-[10px] font-bold text-white uppercase tracking-[0.2em] transition-all duration-300 shadow-lg shadow-blue-900/40">Download Full CV Document</a>
+                </div>
+
+                <div class="p-6 liquid-glass rounded-xl space-y-1 text-xs shadow-2xl">
+                    <h4 class="font-bold text-slate-500 uppercase tracking-[0.2em] text-[9px]">Professional Reference</h4>
+                    <p class="text-white font-bold text-sm tracking-tight mt-1">Indika Rathnayaka</p>
+                    <p class="text-slate-300 font-light mt-0.5">Verification Dial: 0211190165</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="reflections" class="scroll-mt-24 space-y-12">
+            <div class="space-y-2">
+                <span class="text-[10px] font-bold uppercase tracking-[0.3em] text-blue-400">04 / CRITICAL DOSSIER</span>
+                <h2 class="text-4xl font-black text-white tracking-[-0.02em] uppercase">REFLECTIVE LEARNING LOGS</h2>
+            </div>
+            
+            <div class="space-y-6 text-xs leading-relaxed tracking-wide">
+                <div class="liquid-glass p-8 rounded-xl shadow-2xl space-y-4">
+                    <div class="flex justify-between items-center border-b border-white/5 pb-3">
+                        <span class="font-bold text-white uppercase tracking-[0.2em] text-[10px] text-blue-400">Learning Log 01</span>
+                        <span class="text-slate-500 font-bold uppercase tracking-wider text-[9px]">Strategic Workflows</span>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-6 text-slate-300 font-light">
+                        <div class="space-y-1 bg-slate-950/40 p-4 rounded border border-white/5">
+                            <strong class="text-white font-medium block uppercase text-[9px] tracking-wider text-slate-400">Skill Acquired</strong>
+                            <p>I analyzed advanced methodologies for managing organizational data frameworks and transforming legacy business models into optimized digital environments.</p>
+                        </div>
+                        <div class="space-y-1 bg-slate-950/40 p-4 rounded border border-white/5">
+                            <strong class="text-blue-400 font-medium block uppercase text-[9px] tracking-wider">Academic/Professional Utility</strong>
+                            <p>Understanding systematic business models allows me to seamlessly bridge creative design outputs with corporate strategic goals, making my project timelines predictable and scalable.</p>
+                        </div>
+                        <div class="space-y-1 bg-slate-950/40 p-4 rounded border border-white/5">
+                            <strong class="text-emerald-400 font-medium block uppercase text-[9px] tracking-wider">Application Blueprint</strong>
+                            <p>I will immediately utilize these management tools to evaluate structural performance trends and build robust production briefs for corporate digital media accounts.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="liquid-glass p-8 rounded-xl shadow-2xl space-y-4">
+                    <div class="flex justify-between items-center border-b border-white/5 pb-3">
+                        <span class="font-bold text-white uppercase tracking-[0.2em] text-[10px] text-blue-400">Learning Log 02</span>
+                        <span class="text-slate-500 font-bold uppercase tracking-wider text-[9px]">Stakeholder Management Matrix</span>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-6 text-slate-300 font-light">
+                        <div class="space-y-1 bg-slate-950/40 p-4 rounded border border-white/5">
+                            <strong class="text-white font-medium block uppercase text-[9px] tracking-wider text-slate-400">Skill Acquired</strong>
+                            <p>I mastered communication matrices aimed at gathering business requirements from non-technical stakeholders and converting them into actionable parameters.</p>
+                        </div>
+                        <div class="space-y-1 bg-slate-950/40 p-4 rounded border border-white/5">
+                            <strong class="text-blue-400 font-medium block uppercase text-[9px] tracking-wider">Academic/Professional Utility</strong>
+                            <p>In creative fields, project variance often occurs due to vague requirement metrics. This skill bridges the gap between client expectations and creative engineering execution.</p>
+                        </div>
+                        <div class="space-y-1 bg-slate-950/40 p-4 rounded border border-white/5">
+                            <strong class="text-emerald-400 font-medium block uppercase text-[9px] tracking-wider">Application Blueprint</strong>
+                            <p>I will introduce structured feedback loops and unified design requirement protocols into our forthcoming case study modules to minimize project delays.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="liquid-glass p-8 rounded-xl shadow-2xl space-y-4">
+                    <div class="flex justify-between items-center border-b border-white/5 pb-3">
+                        <span class="font-bold text-white uppercase tracking-[0.2em] text-[10px] text-blue-400">Learning Log 03</span>
+                        <span class="text-slate-500 font-bold uppercase tracking-wider text-[9px]">Agile Project Frameworks</span>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-6 text-slate-300 font-light">
+                        <div class="space-y-1 bg-slate-950/40 p-4 rounded border border-white/5">
+                            <strong class="text-white font-medium block uppercase text-[9px] tracking-wider text-slate-400">Skill Acquired</strong>
+                            <p>I evaluated tactical agile scrum frameworks, tracking sprint velocity metrics, and balancing product backlog parameters against delivery timelines.</p>
+                        </div>
+                        <div class="space-y-1 bg-slate-950/40 p-4 rounded border border-white/5">
+                            <strong class="text-blue-400 font-medium block uppercase text-[9px] tracking-wider">Academic/Professional Utility</strong>
+                            <p>Modern digital content pipelines depend extensively on rapid deployment timelines; managing task prioritization ensures high production standards remain stable.</p>
+                        </div>
+                        <div class="space-y-1 bg-slate-950/40 p-4 rounded border border-white/5">
+                            <strong class="text-emerald-400 font-medium block uppercase text-[9px] tracking-wider">Application Blueprint</strong>
+                            <p>I am structuring my research workflows and asset creation targets into weekly production sprints to measure speed and efficiency.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="liquid-glass p-8 rounded-xl shadow-2xl space-y-4">
+                    <div class="flex justify-between items-center border-b border-white/5 pb-3">
+                        <span class="font-bold text-white uppercase tracking-[0.2em] text-[10px] text-blue-400">Learning Log 04</span>
+                        <span class="text-slate-500 font-bold uppercase tracking-wider text-[9px]">Digital Assets &amp; Security</span>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-6 text-slate-300 font-light">
+                        <div class="space-y-1 bg-slate-950/40 p-4 rounded border border-white/5">
+                            <strong class="text-white font-medium block uppercase text-[9px] tracking-wider text-slate-400">Skill Acquired</strong>
+                            <p>I analyzed local information security protocols, file storage protections, and digital sovereignty frameworks applicable within New Zealand business ecosystems.</p>
+                        </div>
+                        <div class="space-y-1 bg-slate-950/40 p-4 rounded border border-white/5">
+                            <strong class="text-blue-400 font-medium block uppercase text-[9px] tracking-wider">Academic/Professional Utility</strong>
+                            <p>Protecting intellectual property and high-value 3D source files is vital when establishing professional authority within design agencies.</p>
+                        </div>
+                        <div class="space-y-1 bg-slate-950/40 p-4 rounded border border-white/5">
+                            <strong class="text-emerald-400 font-medium block uppercase text-[9px] tracking-wider">Application Blueprint</strong>
+                            <p>I intend to run a security check on the remote servers and storage setups we use for hosting media files.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="liquid-glass p-8 rounded-xl shadow-2xl space-y-4">
+                    <div class="flex justify-between items-center border-b border-white/5 pb-3">
+                        <span class="font-bold text-white uppercase tracking-[0.2em] text-[10px] text-blue-400">Learning Log 05</span>
+                        <span class="text-slate-500 font-bold uppercase tracking-wider text-[9px]">Formative Assessment Loops</span>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-6 text-slate-300 font-light">
+                        <div class="space-y-1 bg-slate-950/40 p-4 rounded border border-white/5">
+                            <strong class="text-white font-medium block uppercase text-[9px] tracking-wider text-slate-400">Skill Acquired</strong>
+                            <p>I investigated metrics for executing comprehensive peer reviews and utilizing structural feedback loops to drive ongoing professional development.</p>
+                        </div>
+                        <div class="space-y-1 bg-slate-950/40 p-4 rounded border border-white/5">
+                            <strong class="text-blue-400 font-medium block uppercase text-[9px] tracking-wider">Academic/Professional Utility</strong>
+                            <p>Continuous review processes prevent creative fatigue, keep project quality consistent, and align our work directly with the evaluation rubric.</p>
+                        </div>
+                        <div class="space-y-1 bg-slate-950/40 p-4 rounded border border-white/5">
+                            <strong class="text-emerald-400 font-medium block uppercase text-[9px] tracking-wider">Application Blueprint</strong>
+                            <p>I am embedding this interactive portfolio link into class focus groups to record critiques and demonstrate active quality control processes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50 bg-slate-950/80 backdrop-blur-2xl px-8 py-4 rounded-xl shadow-2xl flex items-center gap-8 text-[11px] font-black uppercase tracking-[0.25em] highlighted-dock">
+        <a href="#biography" class="text-blue-400 hover:text-white transition-all duration-300 scale-105 hover:scale-110">Bio</a>
+        <a href="#projects" class="text-blue-400 hover:text-white transition-all duration-300 scale-105 hover:scale-110">Work</a>
+        <a href="#development" class="text-blue-400 hover:text-white transition-all duration-300 scale-105 hover:scale-110">Strategy</a>
+        <a href="#reflections" class="text-blue-400 hover:text-white transition-all duration-300 scale-105 hover:scale-110">Logs</a>
+    </div>
+
+</body>
+</html>
